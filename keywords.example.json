@@ -1,0 +1,46 @@
+{
+  "niches": {
+    "fones": {
+      "emoji": "🎧",
+      "weight": 3,
+      "keywords": ["fone bluetooth", "fone sem fio", "headset gamer", "caixa de som bluetooth"],
+      "requireAny": ["fone", "headset", "earbuds", "caixa de som"],
+      "requireBrand": ["jbl", "sony", "edifier", "redmi", "soundcore", "philips", "lenovo", "qcy", "haylou"],
+      "exclude": ["capa", "case", "pelicula", "suporte", "almofada de reposicao", "espuma"],
+      "minPrice": 40
+    },
+    "games": {
+      "emoji": "🎮",
+      "weight": 2,
+      "keywords": ["controle sem fio", "mouse gamer", "teclado mecanico", "mousepad gamer"],
+      "requireAny": ["controle", "mouse", "teclado", "mousepad", "joystick"],
+      "exclude": ["capa", "adesivo", "skin", "grip de silicone"],
+      "minPrice": 30,
+      "amazon": {
+        "keywords": ["controle xbox", "controle dualsense", "mouse logitech", "teclado redragon"]
+      }
+    },
+    "escritorio": {
+      "emoji": "💻",
+      "weight": 1,
+      "keywords": ["suporte notebook", "webcam full hd", "hub usb c", "cadeira de escritorio"],
+      "requireAny": ["suporte", "webcam", "hub", "cadeira", "luminaria de mesa"],
+      "exclude": ["rodizio avulso", "pistao", "peca de reposicao"],
+      "minPrice": 35,
+      "seasonal": [
+        {
+          "months": [1, 2],
+          "keywords": ["mochila notebook", "estojo organizador"]
+        }
+      ]
+    },
+    "casa-inteligente": {
+      "emoji": "💡",
+      "weight": 1,
+      "onlyMarketplaces": ["amazon"],
+      "keywords": ["echo dot", "lampada inteligente", "tomada inteligente"],
+      "requireAny": ["echo", "lampada", "tomada", "alexa"],
+      "exclude": ["capa", "suporte de parede"]
+    }
+  }
+}
